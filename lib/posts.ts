@@ -46,6 +46,40 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'can-i-write-off-my-car-for-business',
+    title: 'Can I Write Off My Car for Business? 2026 Rules Explained',
+    excerpt:
+      'Can you write off your car for business? Who qualifies, which miles are business and which are commuting, the two 2026 mileage rates, standard mileage against actual expenses with real numbers, the method lock-in rules, depreciation and the heavy-SUV rule, and the log the IRS expects. Sourced to IRS Topic 510 and Publication 463.',
+    date: '2026-11-21',
+    minutes: 11,
+    cover: '/blog/can-i-write-off-my-car-for-business/hero-odometer-miles-dashboard.webp',
+    coverAlt:
+      'Close-up of a car instrument cluster in the dark, with the speedometer needle at zero and a red odometer reading of 10,343 miles',
+    linkedin: `Every small-business vehicle has a secret second career. Monday to Friday it is the work van. Saturday it is the soccer shuttle, with a juice box rolling around under the passenger seat that will not be seen again until spring.
+
+The IRS is happy to help pay for the first job. The second one is on you.
+
+Think of your business as a roommate. It pays its share of the rent. It is not paying for the room where you keep the folding chairs.
+
+What actually counts in 2026:
+- Self-employed people can write off the business share of a car. Most W-2 employees cannot.
+- The business mileage rate is 72.5 cents a mile for January through June and 76 cents from July 1. Two rates, one year, so your log needs dates.
+- Commuting from home to your regular workplace is personal, even if you closed a deal at a red light.
+- Standard mileage or actual costs: one illustrative driver with 12,000 business miles out of 20,000 gets $8,910 the mileage way and $5,580 the actual-cost way. Run both.
+- Car loan payments are not deductible. The business share of the interest is, if you are self-employed.
+
+Honest bit: one car, the standard rate and a mileage app on your phone, and you probably do not need an accountant for this one.
+
+We will admit we find the two-rates-in-one-year thing genuinely thrilling. We have been asked to stop bringing it up at lunch.
+
+The van did the driving. Give it the credit. The juice box, sadly, does not qualify.
+
+The full guide, with IRS sources:
+https://njaccountstax.com/blog/can-i-write-off-my-car-for-business
+
+#SmallBusiness #TaxDeductions #SelfEmployed #MileageLog #SmallBusinessTaxes`,
+  },
+  {
     slug: 'home-office-deduction-requirements',
     title: 'Home Office Deduction Requirements, Plainly Explained',
     excerpt:

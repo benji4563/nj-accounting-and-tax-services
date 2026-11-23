@@ -403,6 +403,14 @@ export default function Post() {
               the year, which is easy with a dated log and impossible with a
               notebook that stops in March.
             </p>
+            <p className="mt-4 text-body text-graphite">
+              For the full version, with both methods worked through in
+              dollars and the rules about buying a vehicle, read{' '}
+              <Link href="/blog/can-i-write-off-my-car-for-business" className={linkClass}>
+                can I write off my car for business
+              </Link>
+              .
+            </p>
             <ul className="mt-8 space-y-4 text-body text-graphite">
               <li>
                 <strong className="text-aubergine">Commuting does not count.</strong>{' '}
