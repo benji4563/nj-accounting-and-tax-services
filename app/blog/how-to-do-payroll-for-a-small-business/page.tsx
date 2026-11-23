@@ -516,7 +516,12 @@ export default function Post() {
               <li>
                 <strong className="text-aubergine">Partners usually take draws too.</strong>{' '}
                 A partner is generally not an employee of the partnership, so
-                the same logic applies.
+                the same logic applies. Our guide to{' '}
+                <Link href="/blog/how-to-pay-yourself-as-a-small-business-owner" className={linkClass}>
+                  how to pay yourself as a small business owner
+                </Link>{' '}
+                covers draws, guaranteed payments and S corporation salaries in
+                detail.
               </li>
               <li>
                 <strong className="text-aubergine">S corporation owners who work in the business get a salary.</strong>{' '}

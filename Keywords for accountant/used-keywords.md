@@ -65,3 +65,6 @@ Rows are appended by the content pipeline the moment a post ships. Format:
 | 2026-11-16 | business meal deduction | /blog/business-meal-deduction | R. Deductions & write-offs |
 | 2026-11-18 | home office deduction requirements | /blog/home-office-deduction-requirements | R. Deductions & write-offs |
 | 2026-11-21 | can i write off my car for business | /blog/can-i-write-off-my-car-for-business | R. Deductions & write-offs |
+| 2026-11-23 | payroll taxes explained | /blog/payroll-taxes-explained | S. Payroll |
+| 2026-11-23 | how to pay yourself as a small business owner | /blog/how-to-pay-yourself-as-a-small-business-owner | S. Payroll |
+| 2026-11-23 | can you file a dog on your taxes | /blog/can-you-file-a-dog-on-your-taxes | F. Solopreneur / gig / 1099 tax questions |

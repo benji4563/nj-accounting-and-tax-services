@@ -46,6 +46,112 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'can-you-file-a-dog-on-your-taxes',
+    title: 'Can You File a Dog on Your Taxes? What Actually Counts',
+    excerpt:
+      'Can you file a dog on your taxes? Not as a dependent. What does count: service animals as a medical expense, working dogs in a business, breeding as a business rather than a hobby, and foster costs for a qualified charity, plus the dog costs that never count. Sourced to the IRS.',
+    date: '2026-11-23',
+    minutes: 8,
+    cover: '/blog/can-you-file-a-dog-on-your-taxes/hero-dog-lying-sunny-home-office.webp',
+    coverAlt:
+      'A black and tan dog lying on a sunlit wooden floor under a home office desk, next to an office chair and a bag',
+    linkedin: `Every February, somewhere in America, a small-business owner looks at the dog asleep under the desk and thinks: she depends on me for literally everything. Surely that counts.
+
+It does not. The IRS dependent rules are written for qualifying children and qualifying relatives. Your dog is neither, whatever the family group chat says.
+
+Think of the tax code as a very strict landlord. It is fine with the dog living there. It just will not let the dog sign the lease.
+
+But a few dog costs really are deductible:
+- A guide dog or other service animal can be a medical expense, including food, grooming and vet care, if you itemize.
+- A dog with a real job in a business, like guarding a warehouse or working a farm, can be a business expense.
+- Food and supplies for a dog you foster for a qualified charity can count as a donation.
+- Breeding income is taxable either way. Only a real business gets to deduct the costs.
+
+The honest bit: if your dog is a much-loved pet and nothing more, you do not need us for this one. The answer is no.
+
+We did spend longer than we would like to admit checking whether "emotional support during invoicing" was a recognised category. It is not.
+
+The dog under the desk is still the best employee you have. She is just not on the return.
+
+The full guide, with IRS sources:
+https://njaccountstax.com/blog/can-you-file-a-dog-on-your-taxes
+
+#SmallBusiness #TaxTips #SelfEmployed #SmallBusinessTaxes #TaxDeductions`,
+  },
+  {
+    slug: 'how-to-pay-yourself-as-a-small-business-owner',
+    title: 'How to Pay Yourself as a Small Business Owner',
+    excerpt:
+      'How to pay yourself as a small business owner: owner draws for sole proprietors and single-member LLCs, guaranteed payments for partners, reasonable salary plus distributions for S corporations, a worked $100,000 comparison, and a simple order of operations for how much to take. Sourced to the IRS.',
+    date: '2026-11-23',
+    minutes: 10,
+    cover: '/blog/how-to-pay-yourself-as-a-small-business-owner/hero-calculator-cash-budget-notebook.webp',
+    coverAlt:
+      'A black calculator, a fan of dollar bills, a few coins and a spiral notebook with a handwritten monthly budget on a grey desk',
+    linkedin: `The last Sunday of the month. Two banking apps open on one phone. The business account looks great. The personal account looks like it belongs to someone who has not been paid since August.
+
+You move $1,500 across. You feel guilty. You move $500 back.
+
+Paying yourself is not stealing from your business. It is the business doing the one job you started it for.
+
+Think of the business as a fruit tree. Picking fruit is the point. Sawing off branches whenever you are hungry is the problem.
+
+How it actually works:
+- Sole proprietors and single-member LLCs take an owner's draw. You are taxed on the profit, not on what you draw, so leaving money in the account does not make it tax-free.
+- Partners take guaranteed payments and distributions, reported on a K-1, not a W-2.
+- S corporation owners who work in the business need a reasonable salary through payroll first. Distributions come after.
+- On $100,000 of profit, an illustrative S corporation paying a $60,000 salary saves about $4,950 in employment tax before the extra costs of running it.
+
+The order that removes the guilt: bills, tax set-aside, cash cushion, then a fixed amount on a fixed date.
+
+The honest bit: a sole proprietor with steady, modest profit probably does not need an S corporation or an accountant to do this well. A second bank account and a calendar reminder go a long way.
+
+We will admit we get unreasonably excited about the words "fixed date." It is a whole thing at our office.
+
+Leave the $500 where it is. You earned it.
+
+The full guide, with IRS sources:
+https://njaccountstax.com/blog/how-to-pay-yourself-as-a-small-business-owner
+
+#SmallBusiness #SmallBusinessOwner #SCorp #SelfEmployed #SmallBusinessTaxes`,
+  },
+  {
+    slug: 'payroll-taxes-explained',
+    title: 'Payroll Taxes Explained: Who Pays What in 2026',
+    excerpt:
+      'Payroll taxes explained in plain English: federal income tax withholding, the 6.2% Social Security and 1.45% Medicare split, the 2026 $184,500 wage base, the 0.9% Additional Medicare Tax, FUTA after the state credit, a worked $50,000 employee, Forms 941 and 940, and who is not on payroll. Sourced to the IRS.',
+    date: '2026-11-23',
+    minutes: 10,
+    cover: '/blog/payroll-taxes-explained/hero-hand-calculator-notes-desk.webp',
+    coverAlt:
+      'Top view of a hand pressing keys on a large black calculator beside a notebook full of handwritten sums',
+    linkedin: `Your first payroll run. You agreed to pay someone $20 an hour. Simple.
+
+Then the payroll app shows you two numbers: what they take home, and what the job actually costs you. Neither is the number in your head.
+
+A wage is really three numbers wearing one name tag.
+
+Think of payroll tax like holding a friend's phone while they are on a ride. Part of what passes through your hands was never yours. You are just holding it, and spending it is not an option.
+
+What is actually going on in 2026:
+- The employee has 6.2% Social Security and 1.45% Medicare withheld, plus federal income tax.
+- You match the 6.2% and 1.45% on top of the wage.
+- Social Security stops at $184,500 of wages this year. Medicare never stops.
+- FUTA is 6% of the first $7,000, but usually works out to $42 a year per employee after the state credit.
+- One illustrative $50,000 employee costs you at least $53,867 before state taxes and insurance.
+
+The honest bit: with one or two salaried employees, a good payroll app handles most of this and you may not need an accountant for it at all.
+
+We would put "getting this wrong in either direction is expensive" on a mug, if we sold mugs. We do not sell mugs. We are accountants.
+
+The $20 an hour is still $20 an hour. It just brought friends.
+
+The full guide, with IRS sources:
+https://njaccountstax.com/blog/payroll-taxes-explained
+
+#SmallBusiness #Payroll #PayrollTaxes #SmallBusinessTaxes #Employer`,
+  },
+  {
     slug: 'can-i-write-off-my-car-for-business',
     title: 'Can I Write Off My Car for Business? 2026 Rules Explained',
     excerpt:

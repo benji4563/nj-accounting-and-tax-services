@@ -483,7 +483,12 @@ export default function Post() {
                 Federal unemployment tax, which only the employer pays. For
                 2026 it is 6.0% on the first $7,000 of each employee&rsquo;s
                 wages, with a credit of up to 5.4% for state unemployment tax
-                paid. It is due January 31.
+                paid. It is due January 31. For who pays which of these
+                taxes, and how much, see{' '}
+                <Link href="/blog/payroll-taxes-explained" className={linkClass}>
+                  payroll taxes explained
+                </Link>
+                .
               </li>
               <li>
                 <strong className="text-aubergine">Form 944, once a year, by invitation.</strong>{' '}

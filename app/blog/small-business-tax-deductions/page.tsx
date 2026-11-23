@@ -252,7 +252,12 @@ export default function Post() {
               help you earn the money you report? The bouncer is not impressed
               by how badly you wanted the thing, which is why your streaming
               subscription, however much it helps you decompress after a long
-              day of grooming poodles, does not get in.
+              day of grooming poodles, does not get in. Neither do the poodles,
+              by the way, unless they work for you; we covered that in{' '}
+              <Link href="/blog/can-you-file-a-dog-on-your-taxes" className={linkClass}>
+                can you file a dog on your taxes
+              </Link>
+              .
             </p>
             <ul className="mt-8 space-y-4 text-body text-graphite">
               <li>
