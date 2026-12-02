@@ -17,6 +17,41 @@ the NJ's Accounting LinkedIn company page.
 
 ---
 
+## INCIDENT 2026-12-01 — the same post published 4 days running
+
+**Cause: the `Schedule Daily LinkedIn Company Update` Zap was still switched on.**
+It fired at ~01:01am every day and re-published the September tax-relief test
+copy. Zap history showed five identical successful runs — 27, 28, 29, 30 Nov
+and 1 Dec — and they accounted for the whole 5/100 monthly task usage.
+
+A **Schedule trigger fires on a timer regardless of whether anything was
+published**, so it was always going to repeat whatever body it holds. Ben was
+told to turn it off on 2026-09-26; it was never turned off.
+
+**Fixed:** turned off 2026-12-01, verified off after a full page reload.
+
+What it was NOT — ruled out before touching Zapier:
+
+- **Not the website.** `lib/posts.ts` ordering is correct (`POSTS[0]` was the
+  23 Nov post), and the live feed had 47 items in the right order. The
+  repeated article sat at position ~35.
+- **Not the routine.** It had published nothing since 23 Nov — the keyword
+  pool hit the stop rule — so it made no LinkedIn call in that window at all.
+
+**Still open:** `RSS to LinkedIn Company Update` (Zap id `381460863`) is
+**on** but has **zero runs in 30 days**, despite ~10 new feed items in that
+period. It is enabled yet not firing, so its trigger or action is incomplete.
+It is also redundant now that the routine posts directly, and if it ever does
+start working it will double-post. Recommend turning it off.
+
+**Zap ids:** Schedule `381408589` (off), RSS `381460863` (on, dormant).
+
+**If duplicates appear again, check Zap history FIRST**
+(`zapier.com/app/history`) — it names the culprit in one screen and is far
+faster than reasoning about the feed.
+
+---
+
 ## Current status: direct posting via the Zapier MCP (since 2026-10-09)
 
 The routine posts each article itself, once, with `execute_zapier_write_action`:
