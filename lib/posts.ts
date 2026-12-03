@@ -46,6 +46,41 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'how-to-file-past-years-taxes',
+    title: 'How to File Past Years Taxes: A Step-by-Step Catch-Up Plan',
+    excerpt:
+      'How to file past years taxes, step by step: work out which years are missing, pull your wage and income transcripts from the IRS, use each year’s own forms, e-file the last two years or mail older ones, and claim refunds before the three-year window closes. Sourced to the IRS.',
+    date: '2026-12-02',
+    minutes: 9,
+    cover: '/blog/how-to-file-past-years-taxes/hero-accordion-file-one-pocket-per-year.webp',
+    coverAlt:
+      'An open pale blue accordion file on a wooden table, its brown pockets holding loose papers, seen from above',
+    linkedin: `Somewhere tonight there is an accordion file with a pocket for every tax year. One pocket holds two 1099s and a takeout menu. The next pocket is empty, which is somehow worse.
+
+If that is your file, you are not a tax dodger. You are a person who skipped one messy year, and then the skipping became its own thing. Like a dentist you missed once and now can never call again.
+
+Here is the part nobody tells you: catching up is a list, not a reckoning.
+
+- Find out which years are actually missing. Your IRS online account shows it, and memory is usually off by one.
+- Download your wage and income transcript. The IRS already has the W-2s and 1099s, generally for the last ten years.
+- Prepare each year on that year's own forms. One return per year, oldest first.
+- The last two years can often be e-filed. Older ones go in an envelope, yes, with a stamp.
+- Refunds expire about three years after the original due date. A 2023 refund generally disappears in April 2027.
+
+Think of it like a box set. You can start at season three, but nothing makes sense and somebody is carrying over a loss.
+
+The honest bit: if you are a year or two behind with only W-2 income, you can probably do this yourself. We will cheerfully tell you so.
+
+We will also admit catch-up work is our favourite job. Clients arrive looking like they are at the dentist and leave looking like they had a nap.
+
+Go fill that empty pocket. The takeout menu can stay.
+
+The full step-by-step, with IRS sources:
+https://njaccountstax.com/blog/how-to-file-past-years-taxes
+
+#SmallBusiness #TaxTips #SelfEmployed #BackTaxes #Freelancers`,
+  },
+  {
     slug: 'can-you-file-a-dog-on-your-taxes',
     title: 'Can You File a Dog on Your Taxes? What Actually Counts',
     excerpt:

@@ -526,6 +526,11 @@ export default function Post() {
                 </strong>{' '}
                 Use the prior-year version of Form 1040 and schedules. The IRS
                 says a complete past-due return takes about six weeks to process.
+                Behind on more than one year? Our step-by-step guide on{' '}
+                <Link href="/blog/how-to-file-past-years-taxes" className={linkClass}>
+                  how to file past years taxes
+                </Link>{' '}
+                covers transcripts, e-filing versus mailing, and refund deadlines.
               </li>
               <li>
                 <strong className="text-aubergine">
