@@ -46,6 +46,41 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'what-are-back-taxes',
+    title: 'What Are Back Taxes? How They Grow and How to Fix Them',
+    excerpt:
+      'What are back taxes? Past-year taxes that were filed but not paid, never filed, or underreported. How the 5% late-filing and 0.5% late-payment penalties and interest grow, how to find out what you owe, payment plans, penalty relief, and when to get help. Sourced to the IRS.',
+    date: '2026-12-04',
+    minutes: 9,
+    cover: '/blog/what-are-back-taxes/hero-income-tax-envelope-on-pile-of-mail.webp',
+    coverAlt:
+      'A white envelope with INCOME TAX handwritten in red, a red pen lying across it, on top of a loose pile of plain white envelopes',
+    linkedin: `Every kitchen has the drawer. Rubber bands. A charger for a phone you no longer own. One AA battery of unknown loyalties. And, in a surprising number of small-business homes, a neat little stack of unopened envelopes from the IRS.
+
+If that is your drawer, you are not a tax cheat. You are a person who had one bad quarter and then stopped opening mail. Very common. Very fixable.
+
+Back taxes are just past-year taxes that were not paid in full. Filed but not paid, never filed, or a 1099 that went missing from the return.
+
+The trouble is that they do not sit still. Think of a library late fee that went to law school:
+
+- Filing late costs 5% of the unpaid tax per month, up to 25%.
+- Paying late costs 0.5% per month, also up to 25%.
+- Interest runs on top, including on the penalties.
+
+Notice which one is ten times bigger. If you cannot pay, file anyway. Filing on time and paying late is the cheap way to be behind.
+
+Individuals who owe $50,000 or less and have filed every return can set up an IRS payment plan online in an evening. If that is you, you honestly do not need us. Spend the fee on the balance.
+
+If it is several unfiled years, payroll tax, or a letter that says "intent to levy," that is where we come in. We will admit we enjoy turning a drawer of envelopes into one spreadsheet with one number on it more than is probably healthy.
+
+The tax is already owed. Opening the envelopes does not make it bigger. The battery can stay.
+
+What back taxes are, how they grow, and how to get out from under them, with IRS sources:
+https://njaccountstax.com/blog/what-are-back-taxes
+
+#SmallBusiness #TaxTips #BackTaxes #SelfEmployed #IRS`,
+  },
+  {
     slug: 'how-to-file-past-years-taxes',
     title: 'How to File Past Years Taxes: A Step-by-Step Catch-Up Plan',
     excerpt:

@@ -257,7 +257,12 @@ export default function Post() {
                 </strong>{' '}
                 This is the most common reason people go looking for tax
                 resolution — a notice arrived with a number bigger than what
-                is sitting in the bank account.
+                is sitting in the bank account. If you&rsquo;re still working
+                out what that number is made of, start with{' '}
+                <Link href="/blog/what-are-back-taxes" className={linkClass}>
+                  what back taxes are and how they grow
+                </Link>
+                .
               </li>
               <li>
                 <strong className="text-aubergine">
