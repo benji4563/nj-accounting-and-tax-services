@@ -46,6 +46,42 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'why-do-i-owe-taxes',
+    title: 'Why Do I Owe Taxes? The Real Reasons and How to Fix Them',
+    excerpt:
+      'Why do I owe taxes? Because less was paid in during the year than the tax on your return. The common causes for W-2 employees and the self-employed, including 15.3% self-employment tax, the $1,000 and 90% penalty rules, what to do if you owe now, and how to stop it next year. Sourced to the IRS.',
+    date: '2026-12-05',
+    minutes: 9,
+    cover: '/blog/why-do-i-owe-taxes/hero-taxes-card-on-1040-forms.webp',
+    coverAlt:
+      'A white card printed with the word TAXES lying on blank Form 1040 pages, with a grey pencil and an orange calculator on a marble desk',
+    linkedin: `There is a special silence that falls over a kitchen when the tax software stops spinning and the number at the top turns red.
+
+You had already spent the refund in your head. New clippers. A weekend away. Whatever it was, it is now a payment to the IRS.
+
+If that was you last spring, you did not fill in the form wrong. You just met the part of the tax system nobody explains: it is pay-as-you-go.
+
+Think of it like a bar tab. The IRS expects you to pay as you order, through paycheck withholding or quarterly estimates. Your return is just the bartender adding it up at closing time. A refund means you overpaid the tab. Owing means you ran one.
+
+The usual reasons the tab runs up:
+
+- A W-4 that never caught up with a new job, a marriage or a baby.
+- Two jobs or two earners, each withholding as if it were the only income.
+- Freelance or 1099 income with no tax taken out at all.
+- Self-employment tax: 15.3% for Social Security and Medicare, on top of income tax, because you are now both the employee and the employer.
+
+That last one is the big surprise for anyone who went out on their own this year. Nobody sends a warning. The van, the chair, the laptop all get paid for. The IRS gets paid in April, all at once.
+
+If your problem is just an old W-4, honestly, you do not need us. The IRS Withholding Estimator fixes it in twenty minutes. If you run your own business, that is where we come in. We get a little too excited about turning a scary April into four boring quarterly payments.
+
+Fix the timing, and next spring you buy the clippers.
+
+Why you owe, whether there is a penalty, and how to stop it next year, with IRS sources:
+https://njaccountstax.com/blog/why-do-i-owe-taxes
+
+#SmallBusiness #SelfEmployed #TaxTips #Freelancing #EstimatedTaxes`,
+  },
+  {
     slug: 'what-are-back-taxes',
     title: 'What Are Back Taxes? How They Grow and How to Fix Them',
     excerpt:

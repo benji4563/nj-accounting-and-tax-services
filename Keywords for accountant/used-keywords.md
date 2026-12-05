@@ -70,3 +70,4 @@ Rows are appended by the content pipeline the moment a post ships. Format:
 | 2026-11-23 | can you file a dog on your taxes | /blog/can-you-file-a-dog-on-your-taxes | F. Solopreneur / gig / 1099 tax questions |
 | 2026-12-02 | how to file past years taxes | /blog/how-to-file-past-years-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
 | 2026-12-04 | what are back taxes | /blog/what-are-back-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
+| 2026-12-05 | why do i owe taxes | /blog/why-do-i-owe-taxes | E. Behind on taxes / haven't filed (audit-support intent) |

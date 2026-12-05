@@ -300,7 +300,12 @@ export default function Post() {
               <li>
                 <strong className="text-aubergine">Nothing is withheld, so you pay as you go.</strong>{' '}
                 Most owners cover income tax and self-employment tax with
-                quarterly estimated payments.
+                quarterly estimated payments. Skip them and you find out in
+                April &mdash; our guide to{' '}
+                <Link href="/blog/why-do-i-owe-taxes" className={linkClass}>
+                  why you owe taxes at filing time
+                </Link>{' '}
+                explains how that happens and how to stop it.
               </li>
             </ul>
           </div>
