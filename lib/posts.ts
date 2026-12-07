@@ -46,6 +46,43 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'what-can-i-write-off-on-my-taxes',
+    title: 'What Can I Write Off on My Taxes? A Plain 2026 Guide',
+    excerpt:
+      'What can I write off on my taxes? It depends on how you earn. The 2026 standard deduction, what is worth itemizing, the write-offs you get without itemizing including the new 2025 to 2028 tips, overtime, car loan and senior deductions, what self-employed people can deduct, what never counts, and when to get help. Sourced to the IRS.',
+    date: '2026-12-07',
+    minutes: 10,
+    cover: '/blog/what-can-i-write-off-on-my-taxes/hero-cash-receipts-calculator-desk.webp',
+    coverAlt:
+      'Overhead view of hands holding dollar bills over a wooden desk, with a blue calculator, a notebook, a glass of water and orange and white receipts spread out',
+    linkedin: `Somewhere right now, a person is holding a receipt for running shoes up to the light, building a legal argument.
+
+They did take a work call on a jog once. That has to count.
+
+It does not. And neither does most of what gets called a write-off at barbecues.
+
+Here is the thing nobody at the barbecue mentions: a write-off is a coupon, not a refund. It lowers the income you are taxed on. It does not hand back what you spent.
+
+A $1,000 write-off at a 22% federal bracket saves about $220. You are still out the other $780.
+
+What actually counts depends on how you earn:
+
+→ W-2 employees mostly take the standard deduction. For 2026 that is $16,100 single and $32,200 married filing jointly, per the IRS.
+→ Self-employed people can also deduct ordinary and necessary business costs: supplies, software, business mileage at 72.5 cents a mile for January to June 2026, half of business meals, a qualifying home office.
+→ New for 2025 through 2028: qualified tips up to $25,000, overtime up to $12,500, car loan interest up to $10,000 and an extra $6,000 for people 65 and over. All without itemizing. All with income limits.
+→ Never deductible: your commute, clothes you could wear to dinner, groceries, the gym.
+
+Full disclosure: our fees are a deductible business expense for your business. It is the only time we will ever describe ourselves as a discount.
+
+The new guide sorts it by who you are, with every figure sourced to the IRS:
+
+https://njaccountstax.com/blog/what-can-i-write-off-on-my-taxes
+
+#SmallBusiness #TaxDeductions #SelfEmployed #TaxTips
+
+The running shoes, sadly, remain a personal expense. They can still run to the mailbox when the refund arrives.`,
+  },
+  {
     slug: 'why-do-i-owe-taxes',
     title: 'Why Do I Owe Taxes? The Real Reasons and How to Fix Them',
     excerpt:

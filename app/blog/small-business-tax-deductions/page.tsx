@@ -226,6 +226,15 @@ export default function Post() {
               needs on paper so it survives a question from the IRS. Every rule
               here is sourced to the IRS itself, not to a forum thread.
             </p>
+            <p className="mt-4 text-body text-graphite">
+              If you also want the personal side &mdash; the standard deduction,
+              itemizing and the new 2025 deductions for tips, overtime and
+              seniors &mdash; start with{' '}
+              <Link href="/blog/what-can-i-write-off-on-my-taxes" className={linkClass}>
+                what you can write off on your taxes
+              </Link>
+              .
+            </p>
           </div>
         </Section>
 

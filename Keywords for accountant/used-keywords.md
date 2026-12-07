@@ -71,3 +71,4 @@ Rows are appended by the content pipeline the moment a post ships. Format:
 | 2026-12-02 | how to file past years taxes | /blog/how-to-file-past-years-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
 | 2026-12-04 | what are back taxes | /blog/what-are-back-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
 | 2026-12-05 | why do i owe taxes | /blog/why-do-i-owe-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
+| 2026-12-07 | what can i write off on my taxes | /blog/what-can-i-write-off-on-my-taxes | R. Deductions & write-offs |
