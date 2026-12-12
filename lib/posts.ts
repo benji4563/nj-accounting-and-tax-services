@@ -46,6 +46,44 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'self-employed-tax-deductible-items',
+    title: 'Self Employed Tax Deductible Items: The 2026 List',
+    excerpt:
+      'Self employed tax deductible items come in two groups: Schedule C business expenses such as supplies, software, mileage, a home office and half of meals, and the deductions only the self-employed get, from half of self-employment tax to health insurance, SEP or solo 401(k) contributions and the QBI deduction. The traps, the records, and when to get help. Sourced to the IRS.',
+    date: '2026-12-12',
+    minutes: 10,
+    cover: '/blog/self-employed-tax-deductible-items/hero-cash-calculator-tax-forms-desk.webp',
+    coverAlt:
+      'Overhead view of hands counting dollar bills over a wooden desk covered in printed financial forms, with a black calculator and a laptop',
+    linkedin: `Every freelancer has a sandwich.
+
+Not a real one. A sandwich-shaped hope. The $14 lunch you ate while thinking about a client, now sitting in your bank app, waiting to be promoted to a business expense.
+
+It will not be promoted. But something better is probably being ignored.
+
+Self-employed deductions live in two drawers of the same desk.
+
+The top drawer is Schedule C, the one everyone opens in April: supplies, software, advertising, business mileage at 72.5 cents a mile for January to June 2026 and 76 cents from July, the business share of your phone, a home office used only for work, half of business meals.
+
+The bottom drawer is the one nobody mentions:
+→ Half of your self-employment tax, deductible per IRS Topic 554
+→ Health insurance premiums for you, your spouse and dependents, unless you could have joined an employer-subsidized plan that month
+→ SEP or solo 401k contributions
+→ The qualified business income deduction, up to 20%, whether or not you itemize
+
+Why it matters: a forgotten $2,000 expense in the 22% bracket costs roughly $690 in federal tax, because it gets taxed twice, once as income and once as self-employment earnings.
+
+Full disclosure: our fees are deductible for your business. It is the only time we will call ourselves a write-off and mean it nicely.
+
+The full list, the traps, and the records each item needs, sourced to the IRS:
+
+https://njaccountstax.com/blog/self-employed-tax-deductible-items
+
+#SelfEmployed #Freelancer #TaxDeductions #SmallBusiness
+
+The sandwich stays personal. Eat it anyway. You have a bottom drawer to open.`,
+  },
+  {
     slug: 'what-can-i-write-off-on-my-taxes',
     title: 'What Can I Write Off on My Taxes? A Plain 2026 Guide',
     excerpt:

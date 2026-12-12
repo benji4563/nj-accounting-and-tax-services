@@ -512,6 +512,14 @@ export default function Post() {
                 15.3% self-employment tax as an adjustment to income.
               </li>
             </ul>
+            <p className="mt-6 text-body text-graphite">
+              The full checklist, including the health insurance, retirement
+              and QBI deductions only the self-employed get, is in our guide to{' '}
+              <Link href="/blog/self-employed-tax-deductible-items" className={linkClass}>
+                self employed tax deductible items
+              </Link>
+              .
+            </p>
           </div>
         </Section>
 
