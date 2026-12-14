@@ -73,3 +73,4 @@ Rows are appended by the content pipeline the moment a post ships. Format:
 | 2026-12-05 | why do i owe taxes | /blog/why-do-i-owe-taxes | E. Behind on taxes / haven't filed (audit-support intent) |
 | 2026-12-07 | what can i write off on my taxes | /blog/what-can-i-write-off-on-my-taxes | R. Deductions & write-offs |
 | 2026-12-12 | self employed tax deductible items | /blog/self-employed-tax-deductible-items | R. Deductions & write-offs |
+| 2026-12-14 | what are write offs | /blog/what-are-write-offs | R. Deductions & write-offs |

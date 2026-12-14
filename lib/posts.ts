@@ -46,6 +46,43 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'what-are-write-offs',
+    title: 'What Are Write Offs? A Plain Guide With Real Math',
+    excerpt:
+      'Write offs are expenses you subtract from your income before tax is figured, so you pay tax on less. What one is really worth, worked out for an employee and a self-employed owner, common examples, write-offs vs credits, and why a cash-basis business generally cannot deduct an unpaid invoice. Sourced to the IRS.',
+    date: '2026-12-14',
+    minutes: 9,
+    cover: '/blog/what-are-write-offs/hero-cash-receipts-calculator-desk.webp',
+    coverAlt:
+      'Overhead view of a wooden desk with dollar bills, orange and white receipts, a blue calculator and an open notebook, as someone counts cash',
+    linkedin: `Somewhere right now, a small-business owner is holding a $1,200 espresso machine and saying four words to nobody in particular.
+
+"It's a write-off."
+
+Here is the thing nobody says back. A write-off is not a refund. It is a coupon for the tax on the money, not for the thing you bought.
+
+Think of it like a store coupon that only knocks off your tax rate, and only works on things you genuinely needed for the business.
+
+The math, for a self-employed person in the 22% federal bracket:
+→ A $1,000 business expense saves about $141 in self-employment tax
+→ Plus about $204 in federal income tax
+→ Roughly $345 saved. The other $655 is still gone.
+
+Two more things that surprise people:
+→ A tax credit beats a deduction of the same size, because it comes off the bill, not the income.
+→ On the cash method, an invoice a client never paid generally can't be deducted. It was never counted as income, so there is no tax to take back. IRS Topic 453 spells it out.
+
+In fairness to the phrase, our own fees are a write-off for your business. We are trying very hard to be the useful kind.
+
+The full guide, with examples and the bookkeeping meaning of write-off too:
+
+https://njaccountstax.com/blog/what-are-write-offs
+
+#SmallBusiness #TaxTips #SelfEmployed #Bookkeeping
+
+As for the espresso machine, it went back on the shelf. The dog it was meant to impress never noticed.`,
+  },
+  {
     slug: 'self-employed-tax-deductible-items',
     title: 'Self Employed Tax Deductible Items: The 2026 List',
     excerpt:

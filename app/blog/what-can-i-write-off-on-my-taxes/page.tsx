@@ -198,7 +198,12 @@ export default function Post() {
               <p className="mt-4 text-body text-graphite">
                 A write-off lowers the income you are taxed on. It does not
                 refund the money you spent, and anything personal stays
-                personal however you describe it.
+                personal however you describe it. The arithmetic of what one
+                is really worth is in{' '}
+                <Link href="/blog/what-are-write-offs" className={linkClass}>
+                  what write-offs are and how they save you money
+                </Link>
+                .
               </p>
             </div>
 
