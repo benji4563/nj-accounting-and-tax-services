@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420" role="img" aria-label="Illustration of a financial performance dashboard with revenue, expenses and net profit figures, a twelve-month trend line, a cash-flow bar chart and key performance indicators for margin, runway and days sales outstanding">
+  <defs>
+    <linearGradient id="pdTrend" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA5A3D" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#EA5A3D" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .s { font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .d { font-family: Fraunces, Georgia, "Times New Roman", serif; }
+    </style>
+  </defs>
+
+  <rect x="10" y="10" width="500" height="400" rx="14" fill="#FDFAF2" stroke="#B4AFC0" stroke-opacity="0.45"/>
+  <path d="M10 24a14 14 0 0 1 14-14h472a14 14 0 0 1 14 14v22H10z" fill="#2C1E3F"/>
+  <text class="s" x="30" y="34" font-size="12" font-weight="600" fill="#FDFAF2">Financial performance</text>
+  <text class="s" x="490" y="34" font-size="10" fill="#C4B0DC" text-anchor="end">Illustrative data</text>
+
+  <!-- top figures -->
+  <g>
+    <text class="s" x="30" y="76" font-size="10" fill="#221E2E" opacity="0.7">Revenue</text>
+    <text class="d" x="30" y="99" font-size="20" fill="#2C1E3F">$48,200</text>
+    <text class="s" x="30" y="114" font-size="9" fill="#758F73" font-weight="700">&#9650; 12% MoM</text>
+  </g>
+  <g>
+    <text class="s" x="190" y="76" font-size="10" fill="#221E2E" opacity="0.7">Expenses</text>
+    <text class="d" x="190" y="99" font-size="20" fill="#2C1E3F">$31,450</text>
+    <text class="s" x="190" y="114" font-size="9" fill="#758F73" font-weight="700">&#9660; 4% MoM</text>
+  </g>
+  <g>
+    <text class="s" x="350" y="76" font-size="10" fill="#221E2E" opacity="0.7">Net profit</text>
+    <text class="d" x="350" y="99" font-size="20" fill="#A83A16">$16,750</text>
+    <text class="s" x="350" y="114" font-size="9" fill="#758F73" font-weight="700">&#9650; 9% MoM</text>
+  </g>
+  <line x1="30" y1="130" x2="490" y2="130" stroke="#B4AFC0" stroke-opacity="0.4"/>
+
+  <!-- trend -->
+  <text class="s" x="30" y="152" font-size="10" font-weight="600" fill="#2C1E3F">Net profit trend &#183; 12 months</text>
+  <g stroke="#B4AFC0" stroke-opacity="0.25">
+    <line x1="30" y1="178" x2="490" y2="178"/>
+    <line x1="30" y1="206" x2="490" y2="206"/>
+    <line x1="30" y1="234" x2="490" y2="234"/>
+  </g>
+  <path d="M34 240l38-10 38 6 38-18 38 2 38-14 38-6 38-12 38 4 38-16 38-9 38-14V262H34Z" fill="url(#pdTrend)"/>
+  <path d="M34 240l38-10 38 6 38-18 38 2 38-14 38-6 38-12 38 4 38-16 38-9 38-14" fill="none" stroke="#EA5A3D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="452" cy="153" r="4" fill="#FDFAF2" stroke="#EA5A3D" stroke-width="2.5"/>
+  <line x1="30" y1="262" x2="490" y2="262" stroke="#B4AFC0" stroke-opacity="0.5"/>
+
+  <!-- cash flow -->
+  <text class="s" x="30" y="288" font-size="10" font-weight="600" fill="#2C1E3F">Cash in / cash out</text>
+  <g>
+    <rect x="30" y="300" width="18" height="46" rx="3" fill="#758F73"/>
+    <rect x="52" y="318" width="18" height="28" rx="3" fill="#C4B0DC"/>
+    <rect x="86" y="296" width="18" height="50" rx="3" fill="#758F73"/>
+    <rect x="108" y="314" width="18" height="32" rx="3" fill="#C4B0DC"/>
+    <rect x="142" y="306" width="18" height="40" rx="3" fill="#758F73"/>
+    <rect x="164" y="320" width="18" height="26" rx="3" fill="#C4B0DC"/>
+    <rect x="198" y="290" width="18" height="56" rx="3" fill="#758F73"/>
+    <rect x="220" y="312" width="18" height="34" rx="3" fill="#C4B0DC"/>
+    <rect x="254" y="300" width="18" height="46" rx="3" fill="#758F73"/>
+    <rect x="276" y="316" width="18" height="30" rx="3" fill="#C4B0DC"/>
+    <rect x="310" y="284" width="18" height="62" rx="3" fill="#758F73"/>
+    <rect x="332" y="310" width="18" height="36" rx="3" fill="#C4B0DC"/>
+  </g>
+  <line x1="30" y1="346" x2="350" y2="346" stroke="#B4AFC0" stroke-opacity="0.6"/>
+  <g class="s" font-size="9" fill="#221E2E" opacity="0.7">
+    <rect x="30" y="360" width="9" height="9" rx="2" fill="#758F73"/>
+    <text x="44" y="368">Cash in</text>
+    <rect x="96" y="360" width="9" height="9" rx="2" fill="#C4B0DC"/>
+    <text x="110" y="368">Cash out</text>
+  </g>
+
+  <!-- KPI rail -->
+  <rect x="374" y="278" width="116" height="30" rx="6" fill="#EFD9C9"/>
+  <text class="s" x="384" y="291" font-size="9" fill="#221E2E" opacity="0.75">Gross margin</text>
+  <text class="d" x="480" y="297" font-size="13" fill="#2C1E3F" text-anchor="end">34.8%</text>
+  <rect x="374" y="314" width="116" height="30" rx="6" fill="#EFD9C9"/>
+  <text class="s" x="384" y="327" font-size="9" fill="#221E2E" opacity="0.75">Cash runway</text>
+  <text class="d" x="480" y="333" font-size="13" fill="#2C1E3F" text-anchor="end">7.2 mo</text>
+  <rect x="374" y="350" width="116" height="30" rx="6" fill="#EFD9C9"/>
+  <text class="s" x="384" y="363" font-size="9" fill="#221E2E" opacity="0.75">Days to get paid</text>
+  <text class="d" x="480" y="369" font-size="13" fill="#2C1E3F" text-anchor="end">28</text>
+</svg>

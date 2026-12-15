@@ -96,15 +96,16 @@ export default function RootLayout({
       lang="en"
       className={`${fraunces.variable} ${inter.variable} ${caveat.variable}`}
     >
-      <head>
-        <link
-          rel="preload"
-          as="image"
-          href="/_next/image?url=%2Fnjock-portrait.webp&w=384&q=75"
-          fetchPriority="high"
-          imageSizes="380px"
-        />
-      </head>
+      {/*
+        A hand-written high-priority preload of /njock-portrait.webp used to
+        live here. It was added for the old homepage hero, but it sat in the
+        root layout, so every page on the site fetched that portrait at high
+        priority whether or not it rendered it. Since 2026-12-15 the homepage
+        hero is an illustrated dashboard, which made the preload pure waste
+        competing with the real LCP image. Removed: next/image emits its own
+        preload from `priority`, per page, for whichever hero actually renders
+        (components/home/Hero.tsx here, BlobImage on the location pages).
+      */}
       <body>
         <a
           href="#main-content"

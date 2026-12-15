@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" width="520" height="420" role="img" aria-label="Illustration of a sample monthly bookkeeping report page listing income, expenses, net profit, a monthly summary and reconciliation status with two outstanding transactions">
+  <defs>
+    <style>
+      .s { font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+      .d { font-family: Fraunces, Georgia, "Times New Roman", serif; }
+      .lbl { font-size: 11px; fill: #221E2E; fill-opacity: 0.75; }
+      .num { font-size: 13px; fill: #2C1E3F; }
+    </style>
+  </defs>
+
+  <!-- paper stack -->
+  <rect x="34" y="28" width="452" height="368" rx="12" fill="#EFD9C9" opacity="0.55"/>
+  <rect x="26" y="20" width="452" height="368" rx="12" fill="#C4B0DC" opacity="0.35"/>
+  <rect x="18" y="12" width="452" height="368" rx="12" fill="#FDFAF2" stroke="#B4AFC0" stroke-opacity="0.45"/>
+
+  <!-- header -->
+  <rect x="18" y="12" width="452" height="4" rx="2" fill="#EA5A3D"/>
+  <text class="d" x="42" y="52" font-size="18" fill="#2C1E3F">Monthly bookkeeping report</text>
+  <text class="s" x="42" y="70" font-size="11" fill="#221E2E" opacity="0.65">June 2026 &#183; prepared for illustration only</text>
+  <rect x="356" y="36" width="92" height="22" rx="11" fill="#EFD9C9"/>
+  <text class="s" x="402" y="51" font-size="10" font-weight="700" fill="#A83A16" text-anchor="middle">SAMPLE</text>
+
+  <line x1="42" y1="86" x2="446" y2="86" stroke="#B4AFC0" stroke-opacity="0.5"/>
+
+  <!-- income -->
+  <text class="s" x="42" y="110" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#758F73">INCOME</text>
+  <g>
+    <text class="s lbl" x="42" y="132">Client invoices paid</text>
+    <text class="s num" x="446" y="132" text-anchor="end">$46,900</text>
+    <text class="s lbl" x="42" y="152">Retainers</text>
+    <text class="s num" x="446" y="152" text-anchor="end">$1,300</text>
+  </g>
+  <line x1="42" y1="162" x2="446" y2="162" stroke="#B4AFC0" stroke-opacity="0.35"/>
+  <text class="s" x="42" y="180" font-size="11" font-weight="600" fill="#2C1E3F">Total income</text>
+  <text class="d" x="446" y="181" font-size="14" fill="#2C1E3F" text-anchor="end">$48,200</text>
+
+  <!-- expenses -->
+  <text class="s" x="42" y="210" font-size="10" font-weight="700" letter-spacing="0.08em" fill="#A83A16">EXPENSES</text>
+  <g>
+    <text class="s lbl" x="42" y="232">Payroll &#38; contractors</text>
+    <text class="s num" x="446" y="232" text-anchor="end">$19,800</text>
+    <text class="s lbl" x="42" y="252">Software &#38; subscriptions</text>
+    <text class="s num" x="446" y="252" text-anchor="end">$4,150</text>
+    <text class="s lbl" x="42" y="272">Rent, utilities, insurance</text>
+    <text class="s num" x="446" y="272" text-anchor="end">$7,500</text>
+  </g>
+  <line x1="42" y1="282" x2="446" y2="282" stroke="#B4AFC0" stroke-opacity="0.35"/>
+  <text class="s" x="42" y="300" font-size="11" font-weight="600" fill="#2C1E3F">Total expenses</text>
+  <text class="d" x="446" y="301" font-size="14" fill="#2C1E3F" text-anchor="end">$31,450</text>
+
+  <!-- profit and loss -->
+  <rect x="42" y="316" width="404" height="40" rx="8" fill="#2C1E3F"/>
+  <text class="s" x="58" y="334" font-size="10" fill="#C4B0DC">Profit &#38; loss &#183; net for the month</text>
+  <text class="d" x="58" y="350" font-size="16" fill="#FDFAF2">$16,750</text>
+  <text class="s" x="430" y="342" font-size="11" font-weight="700" fill="#EA5A3D" text-anchor="end">+9% vs May</text>
+
+  <!-- reconciliation status -->
+  <circle cx="52" cy="372" r="6" fill="#758F73"/>
+  <path d="M49 372l2.2 2.4 4.1-4.6" fill="none" stroke="#FDFAF2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="s" x="66" y="376" font-size="10" fill="#221E2E" opacity="0.75">Bank reconciled through 30 June</text>
+  <circle cx="300" cy="372" r="6" fill="#EA5A3D"/>
+  <text class="s" x="314" y="376" font-size="10" fill="#221E2E" opacity="0.75">2 transactions awaiting a receipt</text>
+</svg>

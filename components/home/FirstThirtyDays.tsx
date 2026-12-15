@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Section, SectionHeader } from '@/components/design-system/Section';
 
 const STEPS = [
@@ -30,6 +31,21 @@ export function FirstThirtyDays() {
         eyebrow="Your first 30 days"
         title={<>What actually happens after you say yes.</>}
       />
+
+      {/* The same five steps as a diagram, for people who scan rather than
+          read. Hidden from assistive tech: the list below says it in text.
+          Hidden outright under 768px, where 1000px of diagram shrinks to
+          unreadable and the numbered list does the job on its own. */}
+      <Image
+        src="/visuals/service-delivery.svg"
+        alt=""
+        aria-hidden="true"
+        width={1000}
+        height={212}
+        sizes="(min-width: 1152px) 1152px, 100vw"
+        className="mb-12 hidden h-auto w-full md:block"
+      />
+
       <div className="grid gap-6 md:grid-cols-4">
         {STEPS.map((s, i) => (
           <div key={s.when} className="relative">

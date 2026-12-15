@@ -38,7 +38,7 @@ const SERVICE_LINKS = [
 ];
 
 const COMPANY_LINKS = [
-  { href: '/about', label: 'About Njock' },
+  { href: '/about', label: 'About us' },
   { href: '/blog', label: 'Blog' },
   { href: '/rss.xml', label: 'RSS feed' },
 ];
@@ -79,8 +79,9 @@ export function Footer() {
               <LogoMonogram variant="reversed" size={36} />
             </Link>
             <p className="mt-4 max-w-xs text-body-sm text-lilac/90">
-              Bookkeeping and tax services for small businesses, run by Njock
-              Simon. Focus on growth. We handle the finances.
+              Bookkeeping, accounting and tax services for small businesses
+              across the US. Flat monthly pricing and a named accountant on
+              every account. You focus on growth. We handle the finances.
             </p>
             <div className="mt-6 space-y-2 text-body-sm text-lilac/80">
               <div>
@@ -187,10 +188,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-lilac/15 pt-6 text-body-sm text-lilac/70 md:flex-row md:items-center">
-          <div>
-            &copy; 2026 NJ&rsquo;s Accounting and Tax Services &middot; founded by
-            Njock Simon
-          </div>
+          <div>&copy; 2026 NJ&rsquo;s Accounting and Tax Services</div>
           <div>
             Built with care.{' '}
             <Link href="/contact" className="underline hover:text-ivory">

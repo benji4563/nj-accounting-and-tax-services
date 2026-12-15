@@ -105,7 +105,7 @@ export async function POST(req: Request) {
       {
         error:
           'We could not deliver your message. Please email njock@njaccountstax.com ' +
-          'directly, or book a call at cal.com/njock/discovery — sorry about that.',
+          'directly — sorry about that.',
       },
       { status: 502 },
     );

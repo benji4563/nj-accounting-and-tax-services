@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { Section, SectionHeader } from '@/components/design-system/Section';
 import { Card } from '@/components/design-system/Card';
 
@@ -43,6 +44,34 @@ export function EmotionalRecognition() {
           </Card>
         ))}
       </div>
+
+      {/* What the job actually looks like, start to finish. Illustrative
+          figures — see public/visuals/records-before-after.svg. */}
+      <figure className="mx-auto mt-12 max-w-content">
+        {/* Two cuts of the same picture. The wide one is unreadable under
+            640px, so a stacked portrait variant takes over there. Only one is
+            ever displayed, so only one reaches the accessibility tree. */}
+        <Image
+          src="/visuals/records-before-after.svg"
+          alt="Before and after: loose receipts at angles with question marks over them and nothing reconciled, versus the same spending sorted into categorised rows with amounts, a net-profit figure for June, a six-month bar chart and a reconciled-to-30-June badge."
+          width={880}
+          height={340}
+          sizes="(min-width: 1152px) 1152px, 100vw"
+          className="hidden h-auto w-full sm:block"
+        />
+        <Image
+          src="/visuals/records-before-after-stacked.svg"
+          alt="Before and after: loose receipts at angles with question marks over them and nothing reconciled, versus the same spending sorted into categorised rows with amounts, a net-profit figure for June, a six-month bar chart and a reconciled-to-30-June badge."
+          width={420}
+          height={730}
+          sizes="100vw"
+          className="mx-auto h-auto w-full max-w-[420px] sm:hidden"
+        />
+        <figcaption className="mt-3 text-center text-body-sm text-graphite/70">
+          Illustrative figures. The work is the same either way: sort it,
+          match it, reconcile it, then tell you what it means.
+        </figcaption>
+      </figure>
     </Section>
   );
 }
