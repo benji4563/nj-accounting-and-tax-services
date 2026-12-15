@@ -1,29 +1,43 @@
 /**
  * Booking destination — single source of truth.
  *
- * Background (2026-12-15): every "Book a call" CTA on the site points at
- * `/contact`, and `/contact` was the only page that linked out to Cal.com.
- * It did so via a hardcoded fallback of `njock/discovery`, which resolves to
- * an HTTP 404 — `https://cal.com/njock` 404s at the profile level, so the
- * Cal.com username itself does not exist (a live username returns 200 even
- * with no event type). Visitors who clicked "Open the calendar" hit a
- * "This page could not be found" screen.
+ * History worth keeping:
  *
- * The fallback has been removed deliberately. With no `NEXT_PUBLIC_CAL_LINK`
- * set, `hasCalendar` is false and the calendar card is not rendered at all,
- * so the site never ships a dead booking link again. The moment a working
- * Cal.com link exists, set the env var and the card returns with no code
- * change:
+ * 2026-12-15 (morning). Every "Book a call" CTA pointed at `/contact`, and
+ * `/contact` linked out to Cal.com through a hardcoded fallback of
+ * `njock/discovery`. That URL returned HTTP 404, and so did `cal.com/njock`
+ * on its own, so the username did not resolve at all (a live Cal.com
+ * username returns 200 at the profile level). Visitors who clicked "Open the
+ * calendar" hit a "This page could not be found" screen. The fallback was
+ * removed so no dead link could ship.
  *
- *   NEXT_PUBLIC_CAL_LINK=<username>/<event-slug>     e.g. njaccountstax/discovery
+ * 2026-12-15 (afternoon). Ben set the account up. `cal.com/njock/15min` now
+ * returns 200 — the event slug is `15min`, not `discovery`, which is why the
+ * old URL stayed broken. That verified link is the default below, so the
+ * booking flow works on deploy without a Vercel env change.
  *
- * Do not reintroduce a default value here.
+ * `NEXT_PUBLIC_CAL_LINK` still overrides it, as `<username>/<event-slug>`
+ * with no scheme and no leading slash. Before changing the default, load the
+ * URL and confirm it returns 200 — a 404 here is invisible until a prospect
+ * finds it.
  */
 
-const RAW = (process.env.NEXT_PUBLIC_CAL_LINK || '').trim().replace(/^\/+|\/+$/g, '');
+/** Verified returning HTTP 200 on 2026-12-15. */
+const DEFAULT_CAL_LINK = 'njock/15min';
 
-/** True when a booking link has actually been configured. */
+const RAW = (process.env.NEXT_PUBLIC_CAL_LINK || DEFAULT_CAL_LINK)
+  .trim()
+  .replace(/^https?:\/\/(app\.)?cal\.com\//, '')
+  .replace(/^\/+|\/+$/g, '');
+
+/** True when a booking link is configured. Set the env var to '' to disable. */
 export const hasCalendar = RAW.length > 0;
+
+/** `<username>/<event-slug>`, the form Cal.com's embed expects. */
+export const CAL_LINK = RAW;
+
+/** Namespace for the Cal embed. Derived so it always matches CAL_LINK. */
+export const CAL_NAMESPACE = RAW.split('/').pop() || 'booking';
 
 /** Absolute Cal.com booking URL, or null when none is configured. */
 export const BOOKING_URL = hasCalendar ? `https://cal.com/${RAW}` : null;

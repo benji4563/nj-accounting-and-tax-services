@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Fraunces, Inter, Caveat } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next';
+import { CalFloatingButton } from '@/components/booking/CalFloatingButton';
 import { Nav } from '@/components/layout/Nav';
 import { Footer } from '@/components/layout/Footer';
 import { AskAboutMe } from '@/components/layout/AskAboutMe';
@@ -127,6 +128,8 @@ export default function RootLayout({
           and sets no cookies.
         */}
         <Analytics />
+        {/* Cal.com booking button, pinned bottom-right on every page. */}
+        <CalFloatingButton />
       </body>
     </html>
   );
