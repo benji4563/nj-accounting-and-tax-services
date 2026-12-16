@@ -46,6 +46,42 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'deductions-for-business-expenses',
+    title: 'Deductions for Business Expenses: How and When They Count',
+    excerpt:
+      'Deductions for business expenses let you subtract ordinary and necessary business costs from your income before tax is figured. What qualifies, the business costs that never do, when equipment and start-up costs must be spread over years, which year a prepaid bill lands in, and which Schedule C line each cost goes on in 2026. Sourced to the IRS.',
+    date: '2026-12-16',
+    minutes: 10,
+    cover: '/blog/deductions-for-business-expenses/hero-accordion-file-box-desk.webp',
+    coverAlt:
+      'Overhead view of an open pale-blue accordion file box full of papers, sitting on a light wooden desk',
+    linkedin: `Every small business owns an accordion file with twelve labelled pockets.
+
+Every receipt is in the front one.
+
+Then December arrives, and the plan is to type the whole pile into "business expenses" and go home.
+
+The trouble is that a business expense has to answer three questions, not one. Is it deductible? Which year does it belong to? Where does it go?
+
+Think of it as a sandwich versus a fridge. The sandwich gets used up this year, so you deduct it this year. The fridge works for years, so the tax code wants it spread out, unless a rule lets you deduct it sooner.
+
+A few that surprise people:
+→ A parking ticket from a business errand is never deductible. A late-delivery penalty you owe a customer under a contract generally is.
+→ Pay a year of insurance on October 1 and, on the cash method, only three months belong on this year's return.
+→ Items up to $2,500 each can usually be deducted at once if you make the de minimis election.
+→ In your first year you can elect to deduct up to $5,000 of start-up costs. The rest is spread over 180 months.
+
+In the interest of full disclosure, our own fee is a deductible expense too. It goes on line 17 of Schedule C. We checked before writing this, which is the most accountant thing we have done all week.
+
+The full guide, with the IRS sources:
+
+https://njaccountstax.com/blog/deductions-for-business-expenses
+
+Use the pockets. The accordion file was deductible too.
+
+#SmallBusiness #SmallBusinessTaxes #TaxDeductions #Bookkeeping #SmallBusinessOwner`,
+  },
+  {
     slug: 'what-are-write-offs',
     title: 'What Are Write Offs? A Plain Guide With Real Math',
     excerpt:

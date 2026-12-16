@@ -560,6 +560,14 @@ export default function Post() {
               fraction of a dollar. A deduction reduces your taxable income; it
               does not refund the purchase.
             </p>
+            <p className="mt-4 text-body text-graphite">
+              For the timing side, including start-up costs, prepaid bills and
+              which line each cost goes on, see our guide to{' '}
+              <Link href="/blog/deductions-for-business-expenses" className={linkClass}>
+                deductions for business expenses: how and when they count
+              </Link>
+              .
+            </p>
           </div>
         </Section>
 
