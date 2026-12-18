@@ -75,3 +75,4 @@ Rows are appended by the content pipeline the moment a post ships. Format:
 | 2026-12-12 | self employed tax deductible items | /blog/self-employed-tax-deductible-items | R. Deductions & write-offs |
 | 2026-12-14 | what are write offs | /blog/what-are-write-offs | R. Deductions & write-offs |
 | 2026-12-16 | deductions for business expenses | /blog/deductions-for-business-expenses | R. Deductions & write-offs |
+| 2026-12-18 | why do i owe state tax | /blog/why-do-i-owe-state-tax | E. Behind on taxes / haven't filed (audit-support intent) |

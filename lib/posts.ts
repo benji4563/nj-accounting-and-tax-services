@@ -46,6 +46,42 @@ export type Post = {
 
 export const POSTS: Post[] = [
   {
+    slug: 'why-do-i-owe-state-tax',
+    title: 'Why Do I Owe State Tax? The Real Reasons and the Fixes',
+    excerpt:
+      'Why do I owe state tax when my federal return is fine? Because state tax is withheld and calculated separately. The five causes: a state withholding form never filed, a move or remote job across state lines, city income tax, 1099 income with no state estimates, and state rules that differ from federal ones. Sourced to California, Ohio and Texas agencies.',
+    date: '2026-12-18',
+    minutes: 9,
+    cover: '/blog/why-do-i-owe-state-tax/hero-atlas-us-states-map.webp',
+    coverAlt:
+      'An open atlas lying on a table, showing a map of the United States with each state printed in a different colour',
+    linkedin: `The federal return finishes. Small refund. A quiet fist pump at the kitchen table.
+
+Then the software moves on to the state return, thinks for a second, and asks for a few thousand dollars.
+
+If that was you this year, here is what nobody mentions: you have two tax collectors, and they do not compare notes.
+
+Think of it as two tabs at two bars on the same street. Paying the first one in full does not settle the second, however nicely you explain it to the second bartender.
+
+The usual reasons the state tab runs up:
+→ In many states your W-4 only sets federal withholding. California says so outright: with no state DE 4 on file, you are withheld as Single with zero allowances.
+→ You work remotely for a company in another state, and payroll still thinks you live there.
+→ You freelance or have 1099 income, so nobody withheld state tax either.
+→ Your state does not copy your federal return. California, for one, does not allow the federal HSA deduction.
+
+Bonus fact: California's estimated tax payments are 30%, 40%, 0% and 30% of the year. One of the deadlines asks you to pay nothing at all. We find this more exciting than is probably healthy.
+
+If you have one job in one state and simply never filled in the state form, honestly, you do not need us. One form handed to payroll fixes it.
+
+The full guide, with the state sources:
+
+https://njaccountstax.com/blog/why-do-i-owe-state-tax
+
+Fix the form once, and next spring the fist pump lasts through both returns.
+
+#SmallBusiness #StateTaxes #RemoteWork #TaxTips #Freelancing`,
+  },
+  {
     slug: 'deductions-for-business-expenses',
     title: 'Deductions for Business Expenses: How and When They Count',
     excerpt:

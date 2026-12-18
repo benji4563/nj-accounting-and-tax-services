@@ -339,7 +339,11 @@ export default function Post() {
               State income tax runs on its own track, with its own withholding.
               It&rsquo;s entirely possible to be square with the IRS and short
               with your state &mdash; common after a move or a year of working
-              across a state line.
+              across a state line. Our guide on{' '}
+              <Link href="/blog/why-do-i-owe-state-tax" className={linkClass}>
+                why you owe state tax when your federal return is fine
+              </Link>{' '}
+              walks through the state-only causes.
             </p>
           </div>
         </Section>
